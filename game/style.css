@@ -1,0 +1,37 @@
+/* Gravy Getaway — autumn page chrome. The game itself is drawn on canvas. */
+:root {
+  --cream: #f7e8c9;
+  --ink: #3a2413;
+  --orange: #d96c27;
+  --brown: #7a4a21;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #2b1a0e; }
+body {
+  font-family: Georgia, "Times New Roman", serif;
+  color: var(--cream);
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+#stage { text-align: center; padding: 12px; }
+#game {
+  display: block;
+  width: min(1280px, 96vw);
+  height: auto;
+  border: 6px solid var(--brown);
+  border-radius: 10px;
+  background: #f7e8c9;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.55);
+}
+#hint {
+  margin: 10px 0 0;
+  font-size: 15px;
+  letter-spacing: 0.02em;
+  color: #e8c98f;
+}
+#game:focus-visible {
+  outline: 3px solid #ffd778;
+  outline-offset: 4px;
+}
